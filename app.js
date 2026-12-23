@@ -232,7 +232,7 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 
 const translations = {
   ar: {
-    title: "Lensly - تأجير معدات التصوير",
+    title: "Mahmoud Essam - تأجير معدات التصوير",
     navEquipment: "المعدات",
     navHow: "كيف يعمل",
     navContact: "تواصل معنا",
